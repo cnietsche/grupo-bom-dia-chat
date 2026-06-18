@@ -1,0 +1,22 @@
+# Frontend
+frontend/node_modules
+frontend/dist
+
+# Backend
+backend/target
+backend/data
+
+# Local data
+data
+
+# Git & IDE
+.git
+.gitignore
+.idea
+.vscode
+
+# Docs & misc
+README.md
+*.md
+.env
+*.log
